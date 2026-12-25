@@ -4,7 +4,7 @@
 
 For a local business, or the small agency that runs its ads: Two Nails puts ad spend beside won jobs and writes one report a week.
 
-[60-second recording](demo.webm) | [Sample report as PDF](sample-report.pdf)
+[Live demo](https://two-nails.vercel.app) | [60-second recording](demo.webm) | [Sample report as PDF](sample-report.pdf)
 
 ![A plywood board. Costs per lead on the left, costs per job on the right, and chalk lines that cross between them.](images/desktop-landing.png)
 

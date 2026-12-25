@@ -4,7 +4,7 @@ Shows which ads bring real jobs, in one weekly report. **Concept project:** Harr
 
 **The idea:** the campaign with the cheapest leads is often not the one with the cheapest jobs. A roofer marks a straight line by snapping a chalked string between two nails. Here, the left nail is what a lead cost, the right nail is what a won job cost, and the lines cross where the two disagree. A campaign without a job has only one nail, so its string hangs loose.
 
-**Status:** all four steps of the plan are built: import, matching and numbers, report, weekly delivery. It is not online yet.
+**Status:** all four steps of the plan are built: import, matching and numbers, report, weekly delivery. Live at https://two-nails.vercel.app since December 25, 2026. twonails.nishantdev.online follows once its two DNS records exist.
 
 ## Run it
 
@@ -22,6 +22,7 @@ Open http://localhost:3021.
 | `npm run typecheck`, `npm run lint` | Types and lint |
 | `npm test` | Unit tests: files, dates, amounts, tags, numbers, note, weekly runs |
 | `npm run test:e2e` | Builds, then runs the browser tests on port 3141 |
+| `LIVE=https://two-nails.vercel.app npx playwright test` | The same tests against the published site. All 41 passed on December 25, 2026 |
 | `npm run samples` | Writes the invented files in `public/samples` again. Always the same ones |
 | `npm run assets` | Makes the screenshots, the sample PDF, the link preview and the recording again |
 | `npm run board` | Draws the plywood again |
